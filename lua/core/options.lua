@@ -1,18 +1,19 @@
 vim.o.wrap = false
 
+vim.o.background = 'dark'
+
 vim.opt.nu = true
--- vim.opt.relativenumber = true -- แสดงเลขบรรทัดแบบสัมพัทธ์
-vim.opt.mouse = "a"        -- เปิดใช้งานเมาส์ในทุกโหมด
-vim.opt.expandtab = true   -- ใช้ space แทน tab
-vim.opt.tabstop = 2        -- กำหนดขนาด tab เป็น 2 space
-vim.opt.shiftwidth = 2     -- จำนวน space ที่ใช้ในการเยื้อง
-vim.opt.smartindent = true -- เยื้องอัตโนมัติอย่างชาญฉลาด
-vim.opt.autoindent = true  -- เปิดใช้งานการเยื้องอัตโนมัติ
-vim.g.indent = 6           -- ลบออก: การตั้งค่านี้มักจะถูกจัดการด้วย tabstop/shiftwidth
+-- vim.opt.relativenumber = true
+vim.opt.mouse = "a"
+vim.opt.expandtab = true -- use space for tab
+vim.opt.tabstop = 2
+vim.opt.shiftwidth = 2
+vim.opt.smartindent = true
+vim.opt.autoindent = true
+vim.g.indent = 6
 
 -- UI/Appearance
 vim.opt.termguicolors = true
-
 vim.opt.cmdheight = 1
 
 vim.opt.signcolumn = "yes"
@@ -32,7 +33,6 @@ vim.g.mapleader = " "
 -- อนุญาตให้บัฟเฟอร์ซ่อนอยู่เมื่อเปลี่ยนไปบัฟเฟอร์อื่น
 vim.opt.hidden = true
 vim.opt.inccommand = "split"
-
 
 vim.diagnostic.config({
   virtual_text = true,

@@ -1,5 +1,6 @@
 local map = vim.keymap.set
 local opts = { noremap = true, silent = true }
+local diga = vim.diagnostic
 
 local function o(desc)
   return vim.tbl_extend("force", opts, { desc = desc })
@@ -17,6 +18,19 @@ map("n", "<leader>fg", "<cmd>Telescope live_grep<cr>", o("Grep ในโปร�
 map("n", "<leader>fb", "<cmd>Telescope buffers<cr>", o("Buffers"))
 map("n", "<leader>fr", "<cmd>Telescope oldfiles<cr>", o("ไฟล์ที่เปิดล่าสุด"))
 
+-- jump to error
+map("n", "<F8>", function()
+  diga.jump({ count = 1, float = true })
+end, { desc = "Next diagnostic" })
+
+map("n", "<S-F8>", function()
+  diga.jump({ count = 1, float = true })
+end, { desc = "Next diagnostic" })
+
+map("n", "<leader>e", function()
+  diga.jump({ count = 1, severity = diga.severity.ERROR, float = true })
+end, { desc = "Next Error" })
+
 vim.o.updatetime = 250
 vim.api.nvim_create_autocmd("CursorHold", {
   callback = function()
@@ -24,4 +38,4 @@ vim.api.nvim_create_autocmd("CursorHold", {
   end
 })
 
-vim.keymap.set("n", "<C-k>", vim.lsp.buf.hover, { noremap = true, silent = true })
+-- map("n", "<C-k>", vim.lsp.buf.hover, { noremap = true, silent = true })

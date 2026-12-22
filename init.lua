@@ -18,4 +18,5 @@ require("core.options")
 require("core.keymaps")
 require("core.lsp")
 
-vim.cmd [[colorscheme habamax]]
+-- vim.cmd [[colorscheme vscode]]
+vim.cmd [[colorscheme gruvbox]]

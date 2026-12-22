@@ -5,6 +5,8 @@ require("lazy").setup({
   { "morhetz/gruvbox" },
   { "shaunsingh/nord.nvim" },
   { "ntk148v/habamax.nvim",             dependencies = { "rktjmp/lush.nvim" } },
+  { "rebelot/kanagawa.nvim" },
+  { "Mofiqul/vscode.nvim", opts = { transparent = true } },
 
   -- line
   { 'nvim-lualine/lualine.nvim',        config = function() require("plugins.lua-line") end },
@@ -39,6 +41,15 @@ require("lazy").setup({
 
   -- auto () [] {}
   { "windwp/nvim-autopairs", config = function() require("nvim-autopairs").setup {} end },
+
+  -- venv selector
+  {
+    "linux-cultist/venv-selector.nvim",
+    branch = "main",
+    ft = "python",
+    keys = { { "<leader>vs", "<cmd>VenvSelect<cr>", desc = "Select Venv" } },
+    opts = {},
+  },
 
   {
     "lukas-reineke/indent-blankline.nvim",

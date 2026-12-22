@@ -4,11 +4,12 @@ require("conform").setup({
     -- rust = { "rustfmt" },
     javascript = { "prettier" },
     typescript = { "prettier" },
-    json = { "prettier" },
+    json = { "perttier" },
+    jsonc = { "perttier" },
     html = { "prettier" },
     css = { "prettier" },
     -- go = { "gofmt" },
-    python = { "black" },
+    python = { "ruff_fix", "ruff_format" },
   },
 
   format_on_save = {
