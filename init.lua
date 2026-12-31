@@ -12,11 +12,9 @@ end
 
 vim.opt.rtp:prepend(lazypath)
 
-require("plugins")
-
 require("core.options")
 require("core.keymaps")
-require("core.lsp")
+require("lazy").setup("plugins")
 
--- vim.cmd [[colorscheme vscode]]
-vim.cmd [[colorscheme gruvbox]]
+vim.cmd [[colorscheme vscode]]
+-- vim.cmd [[colorscheme kanagawa]]

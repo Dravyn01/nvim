@@ -30,8 +30,7 @@ vim.opt.undofile = true
 
 vim.g.mapleader = " "
 
--- อนุญาตให้บัฟเฟอร์ซ่อนอยู่เมื่อเปลี่ยนไปบัฟเฟอร์อื่น
-vim.opt.hidden = true
+vim.opt.hidden = true -- buffer can hidden when in new file
 vim.opt.inccommand = "split"
 
 vim.diagnostic.config({
