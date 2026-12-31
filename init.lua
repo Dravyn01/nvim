@@ -14,7 +14,12 @@ vim.opt.rtp:prepend(lazypath)
 
 require("core.options")
 require("core.keymaps")
-require("lazy").setup("plugins")
+
+require("lazy").setup({
+  { import = "plugins" },
+}, {
+  change_detection = { notify = false },
+})
 
 vim.cmd [[colorscheme vscode]]
 -- vim.cmd [[colorscheme kanagawa]]
